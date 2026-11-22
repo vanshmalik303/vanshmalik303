@@ -26,6 +26,7 @@
 - Express.js
 - Git and GitHub
 - PostgreSQL
+- MongoDB
 
 ## Projects
 
