@@ -7,7 +7,7 @@
 Second-year B.Tech CSE (AI) student at Newton School of Technology<br>
 Looking for a **Software Development Engineer internship**
 
-[CodeSync live](https://codesync-sigma-five.vercel.app) · [Sentra live](https://sentra-tan-seven.vercel.app) · [DSA solutions](https://github.com/vanshmalik303/DSA)
+[LinkedIn](https://www.linkedin.com/in/vansh-malik-991501353/) · [CodeSync live](https://codesync-sigma-five.vercel.app) · [Sentra live](https://sentra-tan-seven.vercel.app) · [DSA solutions](https://github.com/vanshmalik303/DSA)
 
 </div>
 
